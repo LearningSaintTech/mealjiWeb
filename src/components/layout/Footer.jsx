@@ -191,7 +191,7 @@ export default function Footer() {
                   </svg>
                 </a> */}
                 <a
-                  href="http://linkedin.com/company/mealji"
+                  href="https://www.linkedin.com/company/mealji"
                   className="w-7 h-7 rounded-full bg-white/10 hover:bg-[#F15A24] text-white flex items-center justify-center transition-colors"
                   aria-label="LinkedIn"
                 >

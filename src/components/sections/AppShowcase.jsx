@@ -1,6 +1,13 @@
 import React from 'react';
 import { Apple } from 'lucide-react';
 
+// Set these when the apps are live (e.g. https://apps.apple.com/in/app/mealji/id… and
+// https://play.google.com/store/apps/details?id=com.mealji). Until then the badges are not links.
+const APP_STORE_URL = "";
+const PLAY_STORE_URL = "";
+const storeLinkProps = (url) =>
+  url ? { target: "_blank", rel: "noopener noreferrer" } : { "aria-disabled": true, title: "Coming soon" };
+
 /*
   Layout is driven by the BG.png artwork (1920 x 1106). On lg+ the content frame
   keeps that aspect ratio and every element is placed in % / cqw of the frame, so the
@@ -41,7 +48,8 @@ export default function AppShowcase() {
 
           <div className="flex flex-col items-start lg:flex-row lg:flex-wrap gap-3 lg:gap-[1cqw]">
             <a
-              href="#download"
+              href={APP_STORE_URL || undefined}
+              {...storeLinkProps(APP_STORE_URL)}
               className="flex items-center gap-2 lg:gap-[0.5cqw] rounded-[6px] lg:rounded-[0.45cqw] bg-black border border-white/20 px-3 py-2 lg:px-[0.9cqw] lg:py-[0.5cqw] text-white transition hover:bg-neutral-800"
             >
               <Apple className="w-6 h-6 lg:w-[max(20px,1.7cqw)] lg:h-[max(20px,1.7cqw)] shrink-0 fill-current" />
@@ -52,7 +60,8 @@ export default function AppShowcase() {
             </a>
 
             <a
-              href="#download"
+              href={PLAY_STORE_URL || undefined}
+              {...storeLinkProps(PLAY_STORE_URL)}
               className="flex items-center gap-2 lg:gap-[0.5cqw] rounded-[6px] lg:rounded-[0.45cqw] bg-black border border-white/20 px-3 py-2 lg:px-[0.9cqw] lg:py-[0.5cqw] text-white transition hover:bg-neutral-800"
             >
               <svg className="w-6 h-6 lg:w-[max(19px,1.6cqw)] lg:h-[max(19px,1.6cqw)] shrink-0" viewBox="0 0 24 24" aria-hidden="true">
