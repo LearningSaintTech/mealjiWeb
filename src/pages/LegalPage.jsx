@@ -6,7 +6,7 @@ import PromoBanner from '../components/ui/PromoBanner';
 /*
   Shared layout for Privacy Policy and Terms & Conditions.
   `doc` = { title, sections: [{ id, title, blocks: [...] }] } from data/legalContent.js
-  Block types: p | list | subheading | label (e.g. "Email: …", "Location: …").
+  Block types: p | list | subheading | label (e.g. "Email: …", "Location: …") | link ({ text, href }).
 */
 const CONTACT_ICONS = { Email: Mail, Phone, Address: MapPin, Website: Globe };
 
@@ -51,6 +51,14 @@ function Block({ block }) {
       );
     case 'subheading':
       return <h3 className="font-condensed font-medium text-[19px] text-[#171717] mt-6 mb-2">{block.text}</h3>;
+    case 'link':
+      return (
+        <p className="my-3 text-[15px] leading-[1.75]">
+          <a href={block.href} className="font-semibold text-[#F15A24] hover:underline">
+            {block.text} &rarr;
+          </a>
+        </p>
+      );
     case 'label':
       if (CONTACT_ICONS[block.label]) return <ContactRow label={block.label} text={block.text} />;
       return (
