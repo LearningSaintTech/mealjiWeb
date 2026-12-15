@@ -454,7 +454,12 @@ export const privacyPolicy = {
         },
         {
           "type": "p",
-          "text": "Visit https://mealji.in to request deletion without needing to reinstall the app."
+          "text": "Visit https://mealji.in/#delete-account to request deletion without needing to reinstall the app."
+        },
+        {
+          "type": "link",
+          "text": "How to delete your Meal Ji account",
+          "href": "#delete-account"
         },
         {
           "type": "p",
@@ -1147,6 +1152,175 @@ export const termsAndConditions = {
         {
           "type": "p",
           "text": "Meal Ji"
+        },
+        {
+          "type": "label",
+          "label": "Email",
+          "text": "themealji@gmail.com"
+        },
+        {
+          "type": "label",
+          "label": "Phone",
+          "text": "+917303141124"
+        },
+        {
+          "type": "label",
+          "label": "Address",
+          "text": "B-48, Sector 65, Noida"
+        },
+        {
+          "type": "label",
+          "label": "Website",
+          "text": "https://mealji.in"
+        }
+      ]
+    }
+  ]
+};
+
+// Account deletion page (#delete-account). Google Play requires a public web page where
+// users can request account and data deletion without the app. Keep it in step with the
+// backend: deleting closes the account at once, signing in within 30 days restores it,
+// and after 30 days personal data is removed (orders kept, anonymised, for legal records).
+export const deleteAccount = {
+  "title": "Delete Your Meal Ji Account",
+  "sections": [
+    {
+      "id": "1",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "This page explains how to delete your Meal Ji account and the personal data linked to it. It applies to the Meal Ji app on Android and iOS and to orders placed with Meal Ji."
+        },
+        {
+          "type": "p",
+          "text": "You can delete your account yourself in the Meal Ji app, or ask us to delete it using the steps below, without needing to install or open the app."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Delete your account in the app",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Open the Meal Ji app and sign in with your mobile number.",
+            "Go to the Profile tab.",
+            "Tap \"Delete account\" (below Log out).",
+            "Read the confirmation and tap Delete to close your account."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "You are signed out straight away on every device, and you stop receiving notifications from Meal Ji."
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Request deletion without the app",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "If you no longer have the app, or cannot sign in, email us from any address with the following details:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Subject: \"Delete my Meal Ji account\".",
+            "The mobile number registered with your Meal Ji account.",
+            "Your name as shown in the app (optional, helps us find your account)."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "To protect your account, we may contact you on the registered mobile number to confirm the request before we act on it. Once confirmed, we close your account and reply by email to let you know it is done."
+        },
+        {
+          "type": "label",
+          "label": "Email",
+          "text": "themealji@gmail.com"
+        },
+        {
+          "type": "label",
+          "label": "Phone",
+          "text": "+917303141124"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Before you delete",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "If an order is still being prepared or delivered, you can delete your account once it has been delivered.",
+            "If you have an active Meal Ji Plus plan, cancel it in My Subscription first. You can delete your account once the plan has ended.",
+            "Any reward points, offers or other unused benefits on your account are lost when the account is deleted."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "What happens to your data",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Straight away"
+        },
+        {
+          "type": "p",
+          "text": "Your account is closed, you are signed out on all devices, and push notifications to your phones stop."
+        },
+        {
+          "type": "subheading",
+          "text": "30 days to change your mind"
+        },
+        {
+          "type": "p",
+          "text": "If you deleted your account by mistake, sign in again with the same mobile number within 30 days to restore it."
+        },
+        {
+          "type": "subheading",
+          "text": "Deleted after 30 days"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Your profile details: name, mobile number, email, date of birth, gender, profile photo, saved location and preferences.",
+            "Your saved delivery addresses, cart and favourite dishes.",
+            "Saved payment methods and your notifications.",
+            "App usage data linked to your account."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Kept, with your personal details removed"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Order, invoice, payment and refund records, kept for accounting, tax and legal requirements. Your name, phone number and address are removed from them.",
+            "Support conversations, with their content removed."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "These records are kept only for as long as the law requires. See our Privacy Policy for more about how we handle personal data."
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Contact Us",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "For any question about deleting your account or your data, contact us:"
         },
         {
           "type": "label",

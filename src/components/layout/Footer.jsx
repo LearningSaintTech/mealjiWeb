@@ -222,6 +222,7 @@ export default function Footer() {
             <a href="#about-us" className="hover:text-[#F15A24] transition-colors">About Us</a>
             <a href="#privacy-policy" className="hover:text-[#F15A24] transition-colors">Privacy Policy</a>
             <a href="#terms-and-conditions" className="hover:text-[#F15A24] transition-colors">Terms &amp; Conditions</a>
+            <a href="#delete-account" className="hover:text-[#F15A24] transition-colors">Delete Account</a>
           </nav>
         </div>
 

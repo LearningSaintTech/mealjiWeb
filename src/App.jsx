@@ -17,7 +17,7 @@ import BusinessPage from './pages/Business';
 import LegalPage from './pages/LegalPage';
 import BlogPost from './pages/BlogPost';
 import { getPostBySlug } from './data/blogData';
-import { privacyPolicy, termsAndConditions } from './data/legalContent';
+import { privacyPolicy, termsAndConditions, deleteAccount } from './data/legalContent';
 
 // Hash -> standalone page. Any other hash (or none) shows the home page.
 const PAGE_HASHES = {
@@ -26,6 +26,8 @@ const PAGE_HASHES = {
   '#for-business': 'business',
   '#privacy-policy': 'privacy',
   '#terms-and-conditions': 'terms',
+  // Public account-deletion page (required by Google Play; linked from the Privacy Policy).
+  '#delete-account': 'delete',
 };
 
 // Article links look like #blog/<slug>
@@ -103,6 +105,8 @@ export default function App() {
           <LegalPage doc={privacyPolicy} eyebrow="Your data, respected" />
         ) : currentView === 'terms' ? (
           <LegalPage doc={termsAndConditions} eyebrow="The fine print" />
+        ) : currentView === 'delete' ? (
+          <LegalPage doc={deleteAccount} eyebrow="Your account, your choice" />
         ) : (
           /* =========================================
              HOME LANDING EXPERIENCE
